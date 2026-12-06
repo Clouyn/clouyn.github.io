@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#dfeeff">
+    <title>Clouynの网站</title>
+    <link rel="icon" href="media/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="page">
+    <main class="shell">
+        <!-- 面板后方的错位底色块 -->
+        <div class="backdrop enter" aria-hidden="true"></div>
+
+        <div class="panel enter">
+            <header class="panel__head enter">
+                <h1 class="panel__title">Clouynの网站</h1>
+            </header>
+
+            <div class="panel__body">
+                <!-- 项目 -->
+                <section class="card enter" data-url="project.html">
+                    <h2 class="card__title">项目 Project</h2>
+                    <hr class="rule">
+
+                    <article class="card card--dark enter">
+                        <h3 class="item__title">VisualBot</h3>
+                        <p class="item__text">（随便写的程序）基于Python的QQ视觉方案机器人！</p>
+                        <div class="chips">
+                            <a class="chip enter" href="https://github.com/Clouyn/VisualBot" target="_blank" rel="noopener">Github仓库</a>
+                        </div>
+                    </article>
+                </section>
+
+                <!-- 游戏 -->
+                <section class="card enter" data-url="game.html">
+                    <h2 class="card__title">游戏 Game</h2>
+                    <hr class="rule">
+
+                    <article class="card card--dark enter">
+                        <img class="logo logo--wide" src="media/up_game_title.svg" alt="UP主模拟器标题图">
+                        <h3 class="item__title">UP主模拟器</h3>
+                    </article>
+
+                    <article class="card card--dark enter">
+                        <img class="logo logo--mid" src="media/four_color_chess_title.svg" alt="四色棋标题图">
+                        <h3 class="item__title">四色棋 (scratch&godot)</h3>
+                    </article>
+                </section>
+
+                <!-- 右侧：视频 + 关于 -->
+                <div class="panel__column">
+                    <section class="card enter">
+                        <h2 class="card__title">视频 Video</h2>
+                        <hr class="rule">
+                        <div class="chips">
+                            <a class="chip enter" href="https://space.bilibili.com/605894827" target="_blank" rel="noopener">Clouyn's Bilibili</a>
+                        </div>
+                    </section>
+
+                    <section class="card enter" data-url="about.html">
+                        <h2 class="card__title">关于 About</h2>
+                        <hr class="rule">
+
+                        <article class="card card--dark enter profile">
+                            <img class="avatar" src="media/clouyn_photo.png" alt="Clouyn头像">
+                            <p class="item__text">
+                                你好！我是Clouyn<br>
+                                是一朵Cloudヾ(^▽^*)<br>
+                                正在睡觉ing
+                            </p>
+                        </article>
+                    </section>
+                </div>
+            </div>
+
+            <footer class="panel__foot enter">
+                <p class="note">版权所有 Clouyn &copy; <span id="year"></span></p>
+            </footer>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

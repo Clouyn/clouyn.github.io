@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#dfeeff">
+    <title>Clouynの游戏</title>
+    <link rel="icon" href="media/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="page">
+    <main class="shell">
+        <div class="backdrop enter" aria-hidden="true"></div>
+
+        <div class="panel enter">
+            <header class="panel__head enter">
+                <a class="back" href="index.html" aria-label="返回首页">
+                    <img src="media/back.svg" alt="">
+                </a>
+                <h1 class="panel__title">游戏 Game</h1>
+            </header>
+
+            <div class="panel__body panel__body--two">
+                <!-- UP主模拟器 -->
+                <section class="card enter">
+                    <img class="logo logo--half" src="media/up_game_title.svg" alt="UP主模拟器标题图">
+
+                    <h2 class="item__title">By Clouyn</h2>
+                    <h2 class="item__title">特别感谢：酪无止境、awaLiny</h2>
+                    <h2 class="item__title">尝试移植Godot中ing……</h2>
+
+                    <p class="item__text">
+                        背景故事：<br>
+                        你是一位大学生，在你大学毕业的那天，你满怀激动，<br>
+                        虽然很多人说：“毕业及失业”，但没有打击你的信心<br>
+                        你想好了，你要做一名UP主！<br>
+                        （目标：成为百大UP主）
+                    </p>
+
+                    <div class="chips">
+                        <a class="chip enter" href="game/up_m_rc.html" target="_blank" rel="noopener">在线游玩</a>
+                        <a class="chip enter" href="https://ccw.site/s/zNZB2" target="_blank" rel="noopener">CCW版游玩链接</a>
+                    </div>
+                </section>
+
+                <!-- 四色棋 -->
+                <section class="card enter">
+                    <img class="logo logo--half" src="media/four_color_chess_title.svg" alt="四色棋标题图">
+
+                    <h2 class="item__title">By Clouyn</h2>
+                    <h2 class="item__title">特别感谢：一只小板凳（Bench233）提供标题艺术设计</h2>
+                    <h2 class="item__title">已移植Godot</h2>
+
+                    <p class="item__text">无聊之中发明的桌游，似乎不太完善（？）</p>
+
+                    <div class="chips">
+                        <a class="chip enter" href="game/four_color_chess/FourColorChess.html" target="_blank" rel="noopener">在线游玩（Godot）</a>
+                        <a class="chip enter" href="https://ccw.site/s/qVQAy" target="_blank" rel="noopener">CCW版游玩链接（Scratch）</a>
+                    </div>
+
+                    <div class="chips">
+                        <a class="chip enter" href="https://www.bilibili.com/opus/1054942863866986534" target="_blank" rel="noopener">基本规则、玩法介绍</a>
+                        <a class="chip enter" href="https://www.bilibili.com/video/BV1uXdRYHEg6" target="_blank" rel="noopener">介绍视频</a>
+                        <a class="chip enter" href="https://wwkd.lanzouy.com/b00zxsaube" target="_blank" rel="noopener">下载链接（Godot，密码3rvm）</a>
+                    </div>
+                </section>
+            </div>
+
+            <footer class="panel__foot enter">
+                <p class="note">版权所有 Clouyn &copy; <span id="year"></span></p>
+            </footer>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

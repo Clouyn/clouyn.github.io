@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#dfeeff">
+    <title>Clouynの项目</title>
+    <link rel="icon" href="media/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="page">
+    <main class="shell">
+        <div class="backdrop enter" aria-hidden="true"></div>
+
+        <div class="panel enter">
+            <header class="panel__head enter">
+                <a class="back" href="index.html" aria-label="返回首页">
+                    <img src="media/back.svg" alt="">
+                </a>
+                <h1 class="panel__title">项目 Project</h1>
+            </header>
+
+            <div class="panel__body panel__body--single">
+                <section class="card enter">
+                    <h2 class="card__title">VisualBot</h2>
+                    <hr class="rule">
+
+                    <h3 class="item__title">（随便写的程序）基于Python的QQ视觉方案机器人！</h3>
+
+                    <div class="note">
+                        <p>声明：对于使用此程序产生的任何后果，需自行承担</p>
+                        <p>如何使用：</p>
+                        <p>因为写着玩的，所以没打包成exe，所以使用前需要装好必要的库（哪个报错装哪个</p>
+                        <p>在 /photo 文件夹中放入相应的图片（本文件夹的 readme_photo.md 文件有具体描述）</p>
+                        <p>在 config.yml 文件中填写相应的信息和 ai keys，在 main.py 运行</p>
+                        <p>程序有很多bug，有问题只能自己改（；´д｀）ゞ</p>
+                    </div>
+
+                    <div class="chips">
+                        <a class="chip enter" href="https://github.com/Clouyn/VisualBot" target="_blank" rel="noopener">Github仓库</a>
+                    </div>
+                </section>
+            </div>
+
+            <footer class="panel__foot enter">
+                <p class="note">版权所有 Clouyn &copy; <span id="year"></span></p>
+            </footer>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
