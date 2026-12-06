@@ -20,6 +20,9 @@
                 <h1 class="panel__title">Clouynの网站</h1>
             </header>
 
+            <!-- 想调哪个容器就给它加 style，直接在下面各块上写即可：
+                 整栏变宽：style="flex: 1.6"   收窄：style="flex: .8"
+                 内部卡片宽度：style="width: 80%"（默认 100%） -->
             <div class="panel__body">
                 <!-- 项目 -->
                 <section class="card enter" data-url="project.html">
@@ -36,7 +39,7 @@
                 </section>
 
                 <!-- 游戏 -->
-                <section class="card enter" data-url="game.html">
+                <section class="card enter" data-url="game.html" style="flex: 1.6">
                     <h2 class="card__title">游戏 Game</h2>
                     <hr class="rule">
 
@@ -46,7 +49,7 @@
                     </article>
 
                     <article class="card card--dark enter">
-                        <img class="logo logo--mid" src="media/four_color_chess_title.svg" alt="四色棋标题图">
+                        <img class="logo logo--mid" src="media/four_color_chess_background.svg" alt="四色棋背景图">
                         <h3 class="item__title">四色棋 (scratch&godot)</h3>
                     </article>
                 </section>
