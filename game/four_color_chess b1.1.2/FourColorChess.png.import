@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bmoorkuoinv1a"
-path="res://.godot/imported/FourColorChess.icon.png-164341924b7ada4975d514400b34c49b.ctex"
+uid="uid://cdy8mx2sxbian"
+path="res://.godot/imported/FourColorChess.png-3c2b0191b2ff4e8ab0d2332e220d8d52.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://build/Web/Beta 1.1.1/FourColorChess.icon.png"
-dest_files=["res://.godot/imported/FourColorChess.icon.png-164341924b7ada4975d514400b34c49b.ctex"]
+source_file="res://build/Web/Beta 1.1.2/FourColorChess.png"
+dest_files=["res://.godot/imported/FourColorChess.png-3c2b0191b2ff4e8ab0d2332e220d8d52.ctex"]
 
 [params]
 
