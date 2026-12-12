@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bmoorkuoinv1a"
-path="res://.godot/imported/FourColorChess.icon.png-cf6b23fcc76190ffcd6d8027f08e5bf2.ctex"
+uid="uid://ct2mqtwd8d1y1"
+path="res://.godot/imported/FourColorChess.apple-touch-icon.png-06ba4bdc7d56094301b64e77c3ff6785.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://build/Web/Beta 1.0.0/FourColorChess.icon.png"
-dest_files=["res://.godot/imported/FourColorChess.icon.png-cf6b23fcc76190ffcd6d8027f08e5bf2.ctex"]
+source_file="res://build/Web/Beta 1.1.1/FourColorChess.apple-touch-icon.png"
+dest_files=["res://.godot/imported/FourColorChess.apple-touch-icon.png-06ba4bdc7d56094301b64e77c3ff6785.ctex"]
 
 [params]
 

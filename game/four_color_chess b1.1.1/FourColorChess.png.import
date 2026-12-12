@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cdy8mx2sxbian"
-path="res://.godot/imported/FourColorChess.png-0c4896828a0da6f4f7c0a789d9aab860.ctex"
+path="res://.godot/imported/FourColorChess.png-e7fb91a0749d10171129f1967b4aa5b0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://build/Web/Beta 1.0.0/FourColorChess.png"
-dest_files=["res://.godot/imported/FourColorChess.png-0c4896828a0da6f4f7c0a789d9aab860.ctex"]
+source_file="res://build/Web/Beta 1.1.1/FourColorChess.png"
+dest_files=["res://.godot/imported/FourColorChess.png-e7fb91a0749d10171129f1967b4aa5b0.ctex"]
 
 [params]
 
